@@ -1,0 +1,3 @@
+doc1 : 80.00%
+doc2 : 80.00%
+highest similarity with : doc1, doc2

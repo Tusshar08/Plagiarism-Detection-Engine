@@ -1,0 +1,12 @@
+# Build output
+out/
+*.class
+
+# Reports written by a run
+/output*.txt
+
+# Editors and OS
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db

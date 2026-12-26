@@ -1,0 +1,1 @@
+A cache keeps recently used data close to the processor. When the cache is full, the least recently used entry is evicted to make room for new data. A good replacement policy improves the hit rate and lowers the average access time.

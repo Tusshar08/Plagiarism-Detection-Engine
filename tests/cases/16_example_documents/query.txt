@@ -1,0 +1,1 @@
+Our service sits behind one address. A load balancer distributes incoming requests across several backend servers, and it checks the health of every server at regular intervals. Data that was used recently is kept close to the processor in a cache, and a good replacement policy improves the hit rate.

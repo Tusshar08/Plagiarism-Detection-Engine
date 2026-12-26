@@ -1,0 +1,4 @@
+ShingleMatching = 51.72%
+JaccardIndex = 35.71%
+CosineScore = 60.26%
+shingle1 = doc position (0 to 14), query position (5 to 19), text = load balancer distribute incom request across several backend server check health every server regular interval

@@ -1,0 +1,1 @@
+Public key cryptography uses a pair of keys. Anyone can encrypt a message with the public key, but only the holder of the private key can decrypt it. Digital signatures reverse the roles of the two keys.

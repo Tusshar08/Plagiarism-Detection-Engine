@@ -1,0 +1,4 @@
+ShingleMatching = 100.00%
+JaccardIndex = 100.00%
+CosineScore = 100.00%
+shingle1 = doc position (0 to 7), query position (0 to 7), text = cat jump dog run analyst notice reduce error

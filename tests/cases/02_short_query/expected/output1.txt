@@ -1,0 +1,3 @@
+ShingleMatching = 0.00%
+JaccardIndex = 50.00%
+CosineScore = 70.71%

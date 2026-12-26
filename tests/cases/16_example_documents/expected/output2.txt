@@ -1,0 +1,5 @@
+ShingleMatching = 32.14%
+JaccardIndex = 30.23%
+CosineScore = 50.89%
+shingle1 = doc position (5 to 7), query position (24 to 26), text = close processor cache
+shingle2 = doc position (18 to 23), query position (27 to 32), text = good replacement policy improve hit rate

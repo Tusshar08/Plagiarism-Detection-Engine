@@ -1,0 +1,1 @@
+A load balancer distributes incoming requests across several backend servers. It checks the health of every server at regular intervals and removes a failed server from the pool. Clients see a single address, so servers can be added or removed without any change on their side.
